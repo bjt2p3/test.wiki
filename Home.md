@@ -1,1 +1,1 @@
-<XML ID='tmp'></XML>
+<IMG SRC="foo.jpg%33">
