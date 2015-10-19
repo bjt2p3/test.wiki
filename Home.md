@@ -1,1 +1,1 @@
-<img src="foo.png" />
+<img src="data:text/html" />
