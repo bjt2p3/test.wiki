@@ -1,1 +1,1 @@
-<img src='something.png' name='name='hi''>
+<img src='something.png' name='<img src=x />''>
