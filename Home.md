@@ -1,5 +1,1 @@
-<p title="ABCD">
-
-hi
-
-</p>
+<XML ID='tmp'></XML>
