@@ -1,1 +1,1 @@
-<img src='something.png' name='<img src=x name="<img src=y />"/>'>
+<canvas id="myCanvas" width="200" height="100"></canvas>
