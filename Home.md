@@ -1,1 +1,2 @@
-<img src="data:text/html" />
+<img src="
+data:text" />
