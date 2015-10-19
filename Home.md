@@ -1,1 +1,1 @@
-<img src="javascript:alert(0)" />
+<img src="foo.png" />
