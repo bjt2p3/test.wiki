@@ -1,1 +1,1 @@
-<img src='something.png' name='querySelector'>
+<img src='something.png' name='\\\\/\/\/\/\querySelector'>
